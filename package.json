@@ -1,0 +1,18 @@
+{
+  "name": "hust-algebra-roadmap",
+  "version": "1.0.0",
+  "description": "Hệ thống cá nhân hóa lộ trình học tập môn Đại số – Đại học Bách khoa Hà Nội (HUST)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js --reset",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "katex": "^0.16.11"
+  }
+}
